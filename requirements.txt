@@ -6,3 +6,4 @@ seaborn
 scipy
 jupyter
 sentence-transformers
+streamlit 1.68.0
